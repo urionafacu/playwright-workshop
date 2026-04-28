@@ -11,6 +11,7 @@
     "test:report": "playwright show-report"
   },
   "devDependencies": {
+    "@playwright/cli": "^1.59.0",
     "@playwright/test": "^1.51.0",
     "@types/node": "^22.10.0",
     "@types/pngjs": "^6.0.5",
